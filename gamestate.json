@@ -1,5 +1,5 @@
 {
-  "day": 335,
+  "day": 336,
   "locations": {
     "pinewood-grove": {
       "id": "pinewood-grove",
@@ -5366,6 +5366,22 @@
           ],
           "population": 1,
           "summary": "On day 334 in Pinewood Grove, The Timberkeep experienced a bountiful surge in their stores. The forest provided generously, yielding a massive abundance of wood for the clan's future endeavors."
+        },
+        {
+          "day": 335,
+          "location": "Pinewood Grove",
+          "clan": "The Timberkeep",
+          "events": [
+            {
+              "type": "RESOURCE_SURGE",
+              "data": {
+                "resource": "wood",
+                "amount": 15
+              }
+            }
+          ],
+          "population": 1,
+          "summary": "On the three hundred and thirty-fifth day, Pinewood Grove experienced a significant surge in wood. The forest offered its silent bounty, rewarding the clan's steady presence among the ancient trees."
         }
       ]
     },
@@ -10734,6 +10750,22 @@
           ],
           "population": 0,
           "summary": "On Day 334 at the Goldforge Mine, The Emberwatch experienced a notable surge in their gold reserves. The tunnels echoed with the renewed productivity of the clan's relentless labors."
+        },
+        {
+          "day": 335,
+          "location": "Goldforge Mine",
+          "clan": "The Emberwatch",
+          "events": [
+            {
+              "type": "RESOURCE_SURGE",
+              "data": {
+                "resource": "gold",
+                "amount": 15
+              }
+            }
+          ],
+          "population": 0,
+          "summary": "On the 335th day at Goldforge Mine, the Emberwatch witnessed a magnificent surge in their gold reserves. The deep veins of the mountain opened up with unprecedented generosity, filling the carts with newfound wealth."
         }
       ]
     },
@@ -13422,6 +13454,14 @@
           "events": [],
           "population": 0,
           "summary": "The sun rises peacefully over Harmony Fields, casting a warm and serene glow across the land. It is a wonderfully calm day for The Prismveil, inspiring all members to reflect on their unity and shared purpose. May this tranquility strengthen your bonds as you continue to walk the path of harmony together."
+        },
+        {
+          "day": 335,
+          "location": "Harmony Fields",
+          "clan": "The Prismveil",
+          "events": [],
+          "population": 0,
+          "summary": "On day 335 in Harmony Fields, a tranquil peace settled across the landscape as the clan embraced a day of quiet reflection. Members of The Prismveil found inspiration in the gentle breeze, knowing that steady harmony is the true foundation of enduring strength."
         }
       ]
     },
@@ -18782,6 +18822,22 @@
           ],
           "population": 0,
           "summary": "Across the Golden Plains, a gentle and prosperous breeze swept through the lands today, bringing with it a bountiful harvest. The Sunherd rejoiced as the earth itself seemed to bless their pastures, yielding a magnificent abundance of food. May this great fortune inspire every member of the clan to stand united, knowing that our patience and dedication are eternally rewarded by the bounty of the world."
+        },
+        {
+          "day": 335,
+          "location": "Golden Plains",
+          "clan": "The Sunherd",
+          "events": [
+            {
+              "type": "RESOURCE_SURGE",
+              "data": {
+                "resource": "food",
+                "amount": 15
+              }
+            }
+          ],
+          "population": 0,
+          "summary": "On day 335 in the Golden Plains, the Sunherd experienced a notable surge in food resources. The amber fields proved exceptionally bountiful, providing the clan with a rich harvest that enriched their daily lives."
         }
       ]
     },
@@ -24142,6 +24198,22 @@
           ],
           "population": 0,
           "summary": "On the 334th day in the Twilight Pits, the Shardveil experienced a notable surge in resources. The forests blessed the clan with a bountiful harvest of wood, strengthening their hold upon the shadowed depths."
+        },
+        {
+          "day": 335,
+          "location": "Twilight Pits",
+          "clan": "The Shardveil",
+          "events": [
+            {
+              "type": "RESOURCE_SURGE",
+              "data": {
+                "resource": "food",
+                "amount": 15
+              }
+            }
+          ],
+          "population": 0,
+          "summary": "On day 335 in the Twilight Pits, the Shardveil experienced a notable surge in food resources. The abundance brought a quiet productivity to the shadowy depths as supplies naturally accumulated."
         }
       ]
     },
@@ -26559,6 +26631,13 @@
           "events": [],
           "population": 0,
           "summary": "The waters of the Wildrift flow steadily through a day of quiet stillness. Let the gentle currents remind all clan members to find strength in patience and preparation for the trials yet to come. May our spirits remain as resilient as the riverbanks that hold the wild tide."
+        },
+        {
+          "day": 335,
+          "location": "The Wildrift",
+          "events": [],
+          "population": 0,
+          "summary": "The waters of the Wildrift flow smoothly beneath the open sky today, undisturbed by strife or storm. Let this quiet moment remind all clan members to find their inner strength and stand united in peace."
         }
       ]
     }
@@ -26601,14 +26680,6 @@
         "attackedCount": 0
       },
       "history": [
-        {
-          "day": 326,
-          "action": {
-            "type": "WAIT",
-            "target": ""
-          },
-          "summary": "You take a moment to observe. When you act again, the world will answer."
-        },
         {
           "day": 327,
           "action": {
@@ -26672,6 +26743,14 @@
             "target": ""
           },
           "summary": "You take a moment to observe. When you act again, the world will answer."
+        },
+        {
+          "day": 335,
+          "action": {
+            "type": "WAIT",
+            "target": ""
+          },
+          "summary": "You take a moment to observe. When you act again, the world will answer."
         }
       ],
       "message": "You take a moment to observe. When you act again, the world will answer."
@@ -26682,7 +26761,7 @@
       "id": "timberkeep",
       "name": "The Timberkeep",
       "description": "Timberkeep’s people dwell in forest clearings surrounded by towering pines. They’re builders and wardens—steady as the trunks that shield their homes.",
-      "wood": 5130,
+      "wood": 5145,
       "food": null,
       "gold": 20,
       "defeatedBy": null,
@@ -26696,7 +26775,7 @@
       "description": "The miners and smiths of Emberwatch live among glowing forges and dusty tunnels rich with gold. They trade sweat for fortune and see progress in every swing of their hammers.",
       "wood": 95,
       "food": 95,
-      "gold": 5125,
+      "gold": 5140,
       "bonus": {
         "gold": 15
       },
@@ -26706,9 +26785,9 @@
       "id": "prismveil",
       "name": "The Prismveil",
       "description": "A gathering of traders and travelers who value balance over greed. Prismveil’s lands hold a little of everything—trees, farms, and gold for trade or craft.",
-      "wood": 1775,
-      "food": 1775,
-      "gold": 1775,
+      "wood": 1780,
+      "food": 1780,
+      "gold": 1780,
       "bonus": {
         "wood": 5,
         "food": 5,
@@ -26721,7 +26800,7 @@
       "name": "The Sunherd",
       "description": "Peaceful and hearty, the Sunherd clan tends vast grazing fields where flocks roam freely. Food means life to them, and their bounty feeds all who stand beside them.",
       "wood": 89,
-      "food": 5113,
+      "food": 5128,
       "gold": 100,
       "bonus": {
         "food": 15
@@ -26733,7 +26812,7 @@
       "name": "The Shardveil",
       "description": "A clan of wanderers drawn to fortune and mystery. Each sunrise brings them a different bounty—some days gold, others wood or food. Chaos is their ally.",
       "wood": 1865,
-      "food": 1534,
+      "food": 1549,
       "gold": 1915,
       "bonus": {},
       "defeatedBy": null
@@ -29190,6 +29269,13 @@
       "bossEvents": [],
       "locationEvents": [],
       "summary": "Upon the three hundred and thirty-fourth rotation of the world, a solitary soul sustains the breath of the realm. In the profound silence between epochs, the lands rest in quiet vigilance, awaiting the dawn of greater deeds."
+    },
+    {
+      "day": 335,
+      "population": 1,
+      "bossEvents": [],
+      "locationEvents": [],
+      "summary": "The solitary sentinel stands vigil beneath the vast, indifferent sky, the sole guardian of an empire reduced to one. In the profound stillness of this realm, time itself seems to hold its breath, waiting for the spark that will either rekindle the fire or let the darkness claim the dawn."
     }
   ]
 }
